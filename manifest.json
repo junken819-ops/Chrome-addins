@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "URL Tracker & Analyzer",
+  "version": "1.0.0",
+  "description": "Track and analyze URLs visited with statistics",
+  "permissions": ["storage", "tabs", "activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
